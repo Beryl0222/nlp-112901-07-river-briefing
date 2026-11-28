@@ -1,0 +1,132 @@
+{
+  "format": 1,
+  "records": [
+    {
+      "id": "r01",
+      "kind": "site",
+      "namespace": "basin",
+      "received_order": 1,
+      "title": "河段名册",
+      "text": "桦桥与北岸站相邻，共同观察丁字口区段。东支流的新桥和西支流的新桥不同，之间无共同河段。",
+      "references": []
+    },
+    {
+      "id": "r02",
+      "kind": "observation",
+      "namespace": "east",
+      "received_order": 2,
+      "title": "零点巡视",
+      "text": "新桥下游二百米东岸见浮冰，西岸受雾未确认。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r03",
+      "kind": "forecast",
+      "namespace": "north",
+      "received_order": 3,
+      "title": "桦桥预报",
+      "text": "如果后半夜转寒，丁字口预计封河。北岸站当前未报告封河。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r04",
+      "kind": "report",
+      "namespace": "north",
+      "received_order": 4,
+      "title": "北岸早班简报",
+      "text": "据桦桥预计后半夜封河，本站西侧仅见浮冰。",
+      "references": [
+        "r03"
+      ]
+    },
+    {
+      "id": "r05",
+      "kind": "observation",
+      "namespace": "west",
+      "received_order": 5,
+      "title": "新桥晨报",
+      "text": "西支新桥桥下现开水面。",
+      "references": [
+        "r01"
+      ]
+    },
+    {
+      "id": "r06",
+      "kind": "handover",
+      "namespace": "north",
+      "received_order": 6,
+      "title": "早班通知 N1",
+      "text": "已交班。丁字口列为会商候选，联络区间6时至7时，需桦桥和北岸站。",
+      "references": []
+    },
+    {
+      "id": "r07",
+      "kind": "handover",
+      "namespace": "east",
+      "received_order": 7,
+      "title": "早班通知 N2",
+      "text": "新桥下游东岸风险待定位。值班员未确认，联络区间6时30至8时。",
+      "references": []
+    },
+    {
+      "id": "r08",
+      "kind": "correction",
+      "namespace": "east",
+      "received_order": 8,
+      "title": "巡视更正",
+      "text": "原“东岸见浮冰”应为东岸灯光反射，实际没见到；西岸没有重查。",
+      "references": [
+        "r02"
+      ]
+    },
+    {
+      "id": "r09",
+      "kind": "observation",
+      "namespace": "east",
+      "received_order": 9,
+      "title": "救援岗独立巡视",
+      "text": "东支新桥西岸有浮冰，6时20拍到。",
+      "references": [
+        "r01",
+        "r02"
+      ]
+    },
+    {
+      "id": "r10",
+      "kind": "meeting",
+      "namespace": "north",
+      "received_order": 10,
+      "title": "会商回执",
+      "text": "北岸站7时以后可参加，桦桥7时前可参加。N1 已通知但暂不合并。",
+      "references": [
+        "r06"
+      ]
+    },
+    {
+      "id": "r11",
+      "kind": "meeting",
+      "namespace": "east",
+      "received_order": 11,
+      "title": "东支联络回执",
+      "text": "新桥东站可出席6时30至7时30，东岸通知还没签收。",
+      "references": [
+        "r07"
+      ]
+    },
+    {
+      "id": "r12",
+      "kind": "forecast",
+      "namespace": "east",
+      "received_order": 12,
+      "title": "新的条件预判",
+      "text": "东支新桥上下均可能出现浮冰，除非水温回升。后半夜预判不覆盖西支。",
+      "references": [
+        "r01"
+      ]
+    }
+  ]
+}
